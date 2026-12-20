@@ -3,7 +3,7 @@
 This repository contains Terraform configurations for deploying a comprehensive secure AWS infrastructure including VPC, EKS cluster, RDS database, Application Load Balancer with WAF, advanced security services, monitoring, and Prisma Cloud integration for security monitoring.
 
 ## Architecture
-
+<img width="980" height="1070" alt="architecture-Page-1 drawio" src="https://github.com/user-attachments/assets/af621a6a-9397-43c8-a57f-c27d298715c4" />
 The infrastructure includes:
 
 - **VPC**: Custom VPC with public and private subnets, NAT gateways, internet gateway, and VPC flow logs
